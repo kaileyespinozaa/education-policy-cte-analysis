@@ -36,6 +36,7 @@ The data shows the differences in college/career readiness, and CTE pathway-plus
 
 ![PACEANALYSIS](Charts/PACE.png) 
 *Source: Policy Analysis for California Education (PACE), Figure 5*
+
 **Caption**: Policy Analysis for California Education (PACE) combines a multitude of datasets to perform a deep analysis on gender, race, and industry sector. While the overall CTE pathway completion seems to vary little by race, the differences come are only more apparent when found across specific industry sectors. These differences in the data confirm that Latine students are 54 percent of the graduating cohort of the CTE program, and 54 percent of the Building and Construction program that CTE provides (PACE, 2023). 
 
 
