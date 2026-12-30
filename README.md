@@ -17,13 +17,15 @@ This project uses the California Department of Education's College/Career Indica
 
 ![education-policy-cte-analysisimage1](Charts/CTER.png)
 
-**Caption**: College and career readiness rates varies by student groups. This chart illustrates that there is 60.2 percent gap on student groups (Asian students at 77.9%) that are more likely to be counted as prepared for college or career than those at the bottom of the chart (Foster Youth at 17.7%).
+##### **Caption**: 
+College and career readiness rates varies by student groups. This chart illustrates that there is 60.2 percent gap on student groups (Asian students at 77.9%) that are more likely to be counted as prepared for college or career than those at the bottom of the chart (Foster Youth at 17.7%).
 
 ## CTE Pathway-Plus Preparedness by Student Group
 
 ![education-policy-cte-analysisimage2](Charts/CTPP.png)
 
-**Caption:** CTE pathway-plus preparedness is a measurable form of hands-on education in California's accountability system. An apparent difference with the first chart highlights the limitations of CTE pathways by failing to illustrate what kind of courses students are taking within CTE as well as how they are performing. Inadequacy can be seen in the rough translation from Chart 2: CTE Pathways, to Chart 1: Career/College Readiness. For example, in Chart 2, Asian students, Filipino students, and socioeconomically disadvantaged students remain at the 3 highest percentages to complete CTE pathways with a grade of C- or better. While going back to observing Chart 1, the rank at which socioeconomic disadvantaged students stand on is not as clearly omitted, they fall to the sixth peg while Asian and Filipino students consistently rank first and second. Which can only allude to the circumstantial disadvantages that we are not able to see only through pure data. 
+##### **Caption:** 
+CTE pathway-plus preparedness is a measurable form of hands-on education in California's accountability system. An apparent difference with the first chart highlights the limitations of CTE pathways by failing to illustrate what kind of courses students are taking within CTE as well as how they are performing. Inadequacy can be seen in the rough translation from Chart 2: CTE Pathways, to Chart 1: Career/College Readiness. For example, in Chart 2, Asian students, Filipino students, and socioeconomically disadvantaged students remain at the 3 highest percentages to complete CTE pathways with a grade of C- or better. While going back to observing Chart 1, the rank at which socioeconomic disadvantaged students stand on is not as clearly omitted, they fall to the sixth peg while Asian and Filipino students consistently rank first and second. Which can only allude to the circumstantial disadvantages that we are not able to see only through pure data. 
 
 #### Method of Analysis
 
@@ -37,7 +39,8 @@ The data shows the differences in college/career readiness, and CTE pathway-plus
 ![PACEANALYSIS](Charts/PACE.png) 
 *Source: Policy Analysis for California Education (PACE), Figure 5*
 
-##### **Caption**: Policy Analysis for California Education (PACE) combines a multitude of datasets to perform a deep analysis on gender, race, and industry sector. While the overall CTE pathway completion seems to vary little by race, the differences come are only more apparent when found across specific industry sectors. These differences in the data confirm that Latine students are 54 percent of the graduating cohort of the CTE program, and 54 percent of the Building and Construction program that CTE provides (PACE, 2023). 
+##### **Caption**: 
+Policy Analysis for California Education (PACE) combines a multitude of datasets to perform a deep analysis on gender, race, and industry sector. While the overall CTE pathway completion seems to vary little by race, the differences come are only more apparent when found across specific industry sectors. These differences in the data confirm that Latine students are 54 percent of the graduating cohort of the CTE program, and 54 percent of the Building and Construction program that CTE provides (PACE, 2023). 
 
 
 ### Academic, Ethical, and My Concerns
