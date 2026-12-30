@@ -15,13 +15,13 @@ For this project, I focused on state-level records, by filtering the dataset to 
 
 ## College Readiness 
 
-![education-policy-cte-analysisimage1](CCR.png)
+![education-policy-cte-analysisimage1](images/CCR.png)
 
 **Caption**: College and career preparedness rates varies by student groups. This chart shows that there is 59.6 percent gap on student groups (Asian students at 77.3%) that are more likely to be counted as prepared for college or career than those at the bottom of the chart (Foster Youth at 17.7%).
 
 ## CTE Pathway-Plus Preparedness by Student Group
 
-![education-policy-cte-analysisimage2](CTEPP.png)
+![education-policy-cte-analysisimage2](images/CTEPP.png)
 
 **Caption:** CTE pathway-plus preparedness is a measurable form of hands-on education in California's accountability system. An apparent difference with the first chart highlights the limitations of CTE pathways by failing to illustrate what kinds of courses students are taking within CTE as well as how they are performing. Inadequacy can be seen in the rough translation from Chart 2: CTE Pathways, to Chart 1: Career/College Readiness. For example, in Chart 2, Asian students, Filipino students, and socioeconomically disadvantaged students remain at the 3 highest percentages to complete CTE pathways with a grade of C- or better. While going back to observing Chart 1, the rank at which socioeconomic disadvantaged students stand on is not as clearly omitted, they fall to the sixth peg while Asian and Filipino students consistently rank first and second. Which can only allude to the circumstantial disadvantages that we are not able to see only through pure data. 
 
