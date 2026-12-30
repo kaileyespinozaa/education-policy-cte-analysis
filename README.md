@@ -6,7 +6,7 @@ This Project aims to observe and analyze California's College/Career Indicator d
 
 
 ## Data Source
-This project uses the California Department of Education's College/Career Indicator data. This dataset includes information about whether high school students are considered prepared for college or careers, based on several measures including, (and mainly), the completion of Career Technical Education pathways.
+This project uses the California Department of Education's College/Career Indicator (CCI) dataset. This dataset includes information about whether high school students are considered prepared for college or careers, based on several measures including, (and mainly), the completion of Career Technical Education pathways.
 
 #### For this project, I decided to compare student groups using two measures:
 1. Overall college or career preparedness rate
@@ -27,8 +27,8 @@ This project uses the California Department of Education's College/Career Indica
 
 #### Method of Analysis
 
-I downloaded the College/Career Indicator dataset and analzsed it in Google Sheets. I filtered the data to state-level records using 'rtype = X' so the analysis would focus on California overall, rather than individual schools or districts. 
-Then I created two pivot tables. The first illustrating the average overall college/career preparedness rates by student group. The second picturing the compared average CTE pathway-plus preparedness rates by student group. I sorted both pivot tables in descending order and removed "ALL" categories to defer arbitrary data. 
+I downloaded the CCI dataset and manipulated it in Google Sheets to conduct an EDA. I filtered the data to state-level records using 'rtype = X' so the analysis would focus on California overall, rather than individual schools or districts. 
+Then I created two pivot tables. The first illustrating the average overall college/career preparedness rates by student group. The second, comparing the average CTE pathway-plus readiness rate by student group. I sorted both pivot tables in descending order and removed "ALL" categories to defer arbitrary data. 
 
 ## What the Data Alone Fails to Show
 
