@@ -15,7 +15,7 @@ This project uses the California Department of Education's College/Career Indica
 
 ## College Readiness 
 
-![education-policy-cte-analysisimage1](Charts/CCR.png)
+![education-policy-cte-analysisimage1](Charts/CTER.png)
 
 **Caption**: College and career readiness rates varies by student groups. This chart illustrates that there is 60.2 percent gap on student groups (Asian students at 77.9%) that are more likely to be counted as prepared for college or career than those at the bottom of the chart (Foster Youth at 17.7%).
 
