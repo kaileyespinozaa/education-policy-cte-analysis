@@ -21,7 +21,7 @@ This project uses the California Department of Education's College/Career Indica
 
 ## CTE Pathway-Plus Preparedness by Student Group
 
-![education-policy-cte-analysisimage2](Charts/CTEPP.png)
+![education-policy-cte-analysisimage2](Charts/CTPP.png)
 
 **Caption:** CTE pathway-plus preparedness is a measurable form of hands-on education in California's accountability system. An apparent difference with the first chart highlights the limitations of CTE pathways by failing to illustrate what kind of courses students are taking within CTE as well as how they are performing. Inadequacy can be seen in the rough translation from Chart 2: CTE Pathways, to Chart 1: Career/College Readiness. For example, in Chart 2, Asian students, Filipino students, and socioeconomically disadvantaged students remain at the 3 highest percentages to complete CTE pathways with a grade of C- or better. While going back to observing Chart 1, the rank at which socioeconomic disadvantaged students stand on is not as clearly omitted, they fall to the sixth peg while Asian and Filipino students consistently rank first and second. Which can only allude to the circumstantial disadvantages that we are not able to see only through pure data. 
 
